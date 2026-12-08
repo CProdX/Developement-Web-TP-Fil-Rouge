@@ -1,4 +1,4 @@
-# 🏗️ Workspace : Développement Web - TP Fil Rouge
+#  Workspace : Développement Web - TP Fil Rouge
 
 Bienvenue dans mon environnement de développement dédié au projet de Ticketing. Ce dépôt suit l'évolution de l'application fil rouge tout au long du semestre.
 
@@ -6,7 +6,7 @@ Le projet est développé de manière progressive et structurée, en respectant 
 
 ---
 
-## 🚀 Lancement de l'application (Étape 3)
+##  Lancement de l'application (Étape 3)
 
 ```bash
 cd Etape_3/public
@@ -15,7 +15,7 @@ php -S localhost:8001
 
 Puis ouvrir : **http://localhost:8001**
 
-### 🔐 Comptes de test
+###  Comptes de test
 - `admin@et.esiea.fr` / `admin123`
 - `collab@et.esiea.fr` / `collab123`
 - `client@et.esiea.fr` / `client123`
